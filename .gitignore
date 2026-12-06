@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+.svelte-kit/
+build/
+
+# Rust / Tauri
+src-tauri/target/
+*.pdb
+
+# Environment & IDE
+.env
+.env.*
+.DS_Store
+Thumbs.db
