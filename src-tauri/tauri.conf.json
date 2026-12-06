@@ -41,7 +41,7 @@
   },
   "plugins": {
     "updater": {
-      "pubkey": "",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDY5NEZCOUNBQzk2QjkzQzYKUldUR2sydkp5cmxQYWJRblQzZENzT0hYd2tKZEZoR1FUV3M1bjc1bmk4a01ZSWwzanBVNUdGTngK",
       "endpoints": [
         "https://github.com/whoisquickyyy/voidsort/releases/latest/download/latest.json"
       ]
